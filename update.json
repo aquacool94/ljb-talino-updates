@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.120-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.120-beta/LJB-Talino-Setup-0.1.120-beta.exe",
-    "sha256": "8318ec82176bbc65acf83f1d5848851fb6ffef3df4de9fe5b26e95cf0f9bbab8",
-    "size": 89579795,
-    "notes": "Standard Windows controls with close confirmation and pending-save protection; latest private portal and activity photo updates.",
-    "published_at": "2026-11-20T12:26:36.434537+00:00"
+    "version": "0.1.121-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.121-beta/LJB-Talino-Setup-0.1.121-beta.exe",
+    "sha256": "bf45f5e6282d914abebc875cb838a4f77be48b3cfb2bf84f076f1970baa132b7",
+    "size": 89602120,
+    "notes": "Learning Energy and a redesigned Learner Profile, with clearer activity follow-up and student-portal energy history.",
+    "published_at": "2026-11-24T10:46:26.867597+00:00"
   },
-  "signature": "oZ3LoPye5ylqLFNNZ7tnpR5SGWuhSuJ1kRlLMs/1nL71EgdbcnQxg5BS1w/u0o7UUFsBwL6wEY51hQNRHHTsBw=="
+  "signature": "9P2akLDmdUYcOKsjV/yr2sB8+ncqAb+8UvB5yqOVb8VYemHtJl1vgymMViHgPb4XzPcqsJtLFb0Y+iiTrf2qDA=="
 }
