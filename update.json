@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.121-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.121-beta/LJB-Talino-Setup-0.1.121-beta.exe",
-    "sha256": "bf45f5e6282d914abebc875cb838a4f77be48b3cfb2bf84f076f1970baa132b7",
-    "size": 89602120,
-    "notes": "Learning Energy and a redesigned Learner Profile, with clearer activity follow-up and student-portal energy history.",
-    "published_at": "2026-11-24T10:46:26.867597+00:00"
+    "version": "0.1.122-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.122-beta/LJB-Talino-Setup-0.1.122-beta.exe",
+    "sha256": "fb37b003aebc39c847e5434710d695cb23e5e3789ee2ab693e7b4b71887988ef",
+    "size": 89608192,
+    "notes": "Personalized portfolio table of contents with learner scores, school logos and signatories.",
+    "published_at": "2026-11-29T08:24:01.598247+00:00"
   },
-  "signature": "9P2akLDmdUYcOKsjV/yr2sB8+ncqAb+8UvB5yqOVb8VYemHtJl1vgymMViHgPb4XzPcqsJtLFb0Y+iiTrf2qDA=="
+  "signature": "qbdFb+VLgGYhwAPsyIDqf/WcwnyCqMdlCAkA2ZfsNEEPdmmBjBqdK6YjHkyO2HV5L9pxzqYjuhvAUbcUpbWLDw=="
 }
