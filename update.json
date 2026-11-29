@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.122-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.122-beta/LJB-Talino-Setup-0.1.122-beta.exe",
-    "sha256": "fb37b003aebc39c847e5434710d695cb23e5e3789ee2ab693e7b4b71887988ef",
-    "size": 89608192,
-    "notes": "Personalized portfolio table of contents with learner scores, school logos and signatories.",
-    "published_at": "2026-11-29T08:24:01.598247+00:00"
+    "version": "0.1.123-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.123-beta/LJB-Talino-Setup-0.1.123-beta.exe",
+    "sha256": "7758f571d8dc0701c59804d102d14b7eabceabd89b592a1cf627873ea73fd900",
+    "size": 89608818,
+    "notes": "Compact portfolio printing with Remarks, official school heading and Parent/Guardian signature.",
+    "published_at": "2026-11-29T13:21:07.566511+00:00"
   },
-  "signature": "qbdFb+VLgGYhwAPsyIDqf/WcwnyCqMdlCAkA2ZfsNEEPdmmBjBqdK6YjHkyO2HV5L9pxzqYjuhvAUbcUpbWLDw=="
+  "signature": "Pw5DoOy1h/ZkmY/j5032o49U/S4zOWOfw7K7FsoqtQrGfHEWiE/kSR3PiXeN9pnimuSezZMaVGRNOHOxL7CbDw=="
 }
