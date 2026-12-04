@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.124-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.124-beta/LJB-Talino-Setup-0.1.124-beta.exe",
-    "sha256": "67065ceee0689dab82f3a8b062ecf2386f69cf25d59c3172006f001cc1402a27",
-    "size": 89704601,
-    "notes": "Compact Grades workspace, ECR-style Class Record, School ID settings and printable Final Grades without local Learner IDs. Existing records and grade calculations are preserved.",
-    "published_at": "2026-12-02T05:02:56.704240+00:00"
+    "version": "0.1.125-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.125-beta/LJB-Talino-Setup-0.1.125-beta.exe",
+    "sha256": "1f4a222cbed069abc6f65d1c4d1bb85ef7b2aab4cccaa62c1cbbfffbf255e5d1",
+    "size": 93877584,
+    "notes": "Compact Learning Energy rows; Activity Performance analytics and printable reports; Top 10 and 75% Passers sharing; private worksheet PDF previews.",
+    "published_at": "2026-12-04T02:21:44.885549+00:00"
   },
-  "signature": "Iwh5EW3SSiOVqBOxCCkxr+XWA82vkc4nt5iMltDTEzboLGEEAhPFUZyjjzO61cJmZ66ugMAEOZpa15LlfvcvCw=="
+  "signature": "r/ejAVc9oYKrRwFF+Zz3P3HeKkyFvV6xDigYvS6vw0s2c1eOjOI3Qj5LxJ+p+38S5i4chMIaHW7Iz62kx0dfCA=="
 }
