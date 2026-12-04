@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.125-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.125-beta/LJB-Talino-Setup-0.1.125-beta.exe",
-    "sha256": "1f4a222cbed069abc6f65d1c4d1bb85ef7b2aab4cccaa62c1cbbfffbf255e5d1",
-    "size": 93877584,
-    "notes": "Compact Learning Energy rows; Activity Performance analytics and printable reports; Top 10 and 75% Passers sharing; private worksheet PDF previews.",
-    "published_at": "2026-12-04T02:21:44.885549+00:00"
+    "version": "0.1.126-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.126-beta/LJB-Talino-Setup-0.1.126-beta.exe",
+    "sha256": "8c1d10d16ad2095ffd9da4e197467c3770e903ffaf9591251d7f4a7b138e88f6",
+    "size": 93898076,
+    "notes": "Intervention logs with evidence photos and reports; faster access to confirmed records; compact activity score entry with HPS and unscored filters.",
+    "published_at": "2026-12-04T14:07:18.111535+00:00"
   },
-  "signature": "r/ejAVc9oYKrRwFF+Zz3P3HeKkyFvV6xDigYvS6vw0s2c1eOjOI3Qj5LxJ+p+38S5i4chMIaHW7Iz62kx0dfCA=="
+  "signature": "gnMiuLsHuaQLgTZQO92qdjJEK2ufO5QRl80tooU3oTA5+J73xt3b11ZKezRWjxJOtiYWgYm9E6Jw5vCVCPWmAA=="
 }
