@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.126-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.126-beta/LJB-Talino-Setup-0.1.126-beta.exe",
-    "sha256": "8c1d10d16ad2095ffd9da4e197467c3770e903ffaf9591251d7f4a7b138e88f6",
-    "size": 93898076,
-    "notes": "Intervention logs with evidence photos and reports; faster access to confirmed records; compact activity score entry with HPS and unscored filters.",
-    "published_at": "2026-12-04T14:07:18.111535+00:00"
+    "version": "0.1.127-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.127-beta/LJB-Talino-Setup-0.1.127-beta.exe",
+    "sha256": "7beb45cfcee95acd80dbc018d50894005e75c074ca4654fc0738a652cc11575f",
+    "size": 93903656,
+    "notes": "Learner status: hide dropped or transferred learners from current lists and reports, preserve records, restore Active, and include inactive learners when printing.",
+    "published_at": "2026-12-05T10:12:30.429052+00:00"
   },
-  "signature": "gnMiuLsHuaQLgTZQO92qdjJEK2ufO5QRl80tooU3oTA5+J73xt3b11ZKezRWjxJOtiYWgYm9E6Jw5vCVCPWmAA=="
+  "signature": "nt5EVdXVCIdzq5PAqT9uep8A6TY03LnNYPT3vP/1Umzruq+IF0BnzNxhdL4Ayg9Z8ktH6YaS2NOKdQZpFoepDw=="
 }
