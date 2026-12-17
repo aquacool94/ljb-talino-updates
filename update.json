@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.127-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.127-beta/LJB-Talino-Setup-0.1.127-beta.exe",
-    "sha256": "7beb45cfcee95acd80dbc018d50894005e75c074ca4654fc0738a652cc11575f",
-    "size": 93903656,
-    "notes": "Learner status: hide dropped or transferred learners from current lists and reports, preserve records, restore Active, and include inactive learners when printing.",
-    "published_at": "2026-12-05T10:12:30.429052+00:00"
+    "version": "0.1.154-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.154-beta/LJB-Talino-Setup-0.1.154-beta.exe",
+    "sha256": "0896af7eebac0c07d87c0811f83017b806e6e5e1a493d6f72d568eff77538dc9",
+    "size": 94016880,
+    "notes": "The Publish grades dialog now names learners who will be skipped because they have no grade for the term.",
+    "published_at": "2026-12-16T04:11:22.323648+00:00"
   },
-  "signature": "nt5EVdXVCIdzq5PAqT9uep8A6TY03LnNYPT3vP/1Umzruq+IF0BnzNxhdL4Ayg9Z8ktH6YaS2NOKdQZpFoepDw=="
+  "signature": "/wtAlocHzbwI69M8ATJMa7J3w2fFsbEiwUqjI7vcq/1QwqrjaK16ZTatl2qBZWybiV2rfAC6K6+K+o1VWYHRCw=="
 }
