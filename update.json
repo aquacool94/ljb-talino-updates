@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.154-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.154-beta/LJB-Talino-Setup-0.1.154-beta.exe",
-    "sha256": "0896af7eebac0c07d87c0811f83017b806e6e5e1a493d6f72d568eff77538dc9",
-    "size": 94016880,
-    "notes": "The Publish grades dialog now names learners who will be skipped because they have no grade for the term.",
-    "published_at": "2026-12-16T04:11:22.323648+00:00"
+    "version": "0.1.155-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.155-beta/LJB-Talino-Setup-0.1.155-beta.exe",
+    "sha256": "6d3da840553ce23282953b6be5cde270ab244420e042ffa144793d7e5ab356db",
+    "size": 94043055,
+    "notes": "School Form 2 monthly attendance reports with reviewed enrollment details, explicit attendance source, missing-data handling and landscape printing.",
+    "published_at": "2026-12-17T10:27:14.227258+00:00"
   },
-  "signature": "/wtAlocHzbwI69M8ATJMa7J3w2fFsbEiwUqjI7vcq/1QwqrjaK16ZTatl2qBZWybiV2rfAC6K6+K+o1VWYHRCw=="
+  "signature": "YT7aSFLQFuIPeETucwvh60lNBqzKARi78h6W0nLNR0GMXn6ffd7PkOGlhmSziZ0CRVUblsK/cLrtWsmO5rBvAg=="
 }
