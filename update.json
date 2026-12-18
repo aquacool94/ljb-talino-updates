@@ -2,12 +2,12 @@
   "release": {
     "schema": 1,
     "product": "LJB Talino",
-    "version": "0.1.161-beta",
-    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.161-beta/LJB-Talino-Setup-0.1.161-beta.exe",
-    "sha256": "5bda71b3c78f323323429eb7f21ab547f45cee613b1d2ed7777c936028730248",
-    "size": 94093475,
-    "notes": "Adviser attendance: X/H/L marks with automatic present, no correction reason, SF2 remarks for movements only, sex from the learners list, easier transfers/drops, long bond SF2, printable year consolidation.",
-    "published_at": "2026-12-17T14:05:09.873236+00:00"
+    "version": "0.1.162-beta",
+    "url": "https://github.com/aquacool94/ljb-talino-updates/releases/download/v0.1.162-beta/LJB-Talino-Setup-0.1.162-beta.exe",
+    "sha256": "ca3db4fe86a688b85e6c9a21b21401aea86036a0c472528265d60b85ba1d2c39",
+    "size": 94105860,
+    "notes": "Delete unused duplicate learners from Students with confirmation, linked-record protection and Recycle Bin restoration.",
+    "published_at": "2026-12-18T07:19:17.059799+00:00"
   },
-  "signature": "nymbWwzBWHgfkJgRcDVCNAo/Cw/tTG6lgTXfe4fHdPYswCrTEf9pEqJCDqKzQ3QMS5OGB0Ev9T/x4GiSuJNKCA=="
+  "signature": "PtBK9LeNcm5gxKH4PZuwyxPM1tcilmAJLAyaoW+x6chZrUWZyzy2MeOf+a5c5G3noVoAALFumUiK6A+A8OONBQ=="
 }
